@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07131d">
+<title>Dau Odakyu Tobu Railway | Every Journey Has a Story</title>
+<style>
+:root{--green:#22bd78;--red:#e4484d;--blue:#3288e8;--ink:#07131d;--panel:#102332;--muted:#a9bac7;--white:#f5f8fb;--gold:#f4c66a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.shell{max-width:1200px;margin:auto;padding:0 28px}
+header{position:sticky;top:0;z-index:20;background:rgba(7,19,29,.88);backdrop-filter:blur(18px);border-bottom:1px solid #ffffff14}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:13px;cursor:pointer}.brand-name{font-weight:850;letter-spacing:.02em;line-height:1.05}.brand-name span:nth-child(1){color:var(--green)}.brand-name span:nth-child(2){color:var(--red)}.brand-name span:nth-child(3){color:var(--blue)}.brand small{display:block;color:#a8bac7;font-size:10px;letter-spacing:.19em;margin-top:5px}
+.logo{width:46px;height:46px;display:block;filter:drop-shadow(0 5px 10px #0008)}.navlinks{display:flex;gap:7px;align-items:center}.navlinks button{border:0;background:transparent;color:#c6d2dc;padding:11px 13px;border-radius:999px;font-size:13px;font-weight:700}.navlinks button:hover,.navlinks button.active{background:#ffffff12;color:white}.navlinks .book-nav{background:linear-gradient(110deg,var(--green),var(--blue));color:#06131c;padding:12px 19px}
+.menu{display:none;background:#ffffff12;color:white;border:1px solid #ffffff20;border-radius:12px;padding:10px}
+.view{display:none;animation:appear .35s ease}.view.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.hero{padding:76px 0 62px;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:38px;min-height:570px}.eyebrow{color:var(--green);font-size:11px;font-weight:850;letter-spacing:.24em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,76px);line-height:.99;letter-spacing:-.055em;margin:19px 0 22px;max-width:650px}.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--green),#e8f2ef 48%,var(--blue));background-clip:text;color:transparent}.lead{font-size:17px;line-height:1.75;color:#b9c8d3;max-width:550px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:0;border-radius:999px;padding:15px 22px;font-weight:850;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:9px}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.primary{background:linear-gradient(105deg,var(--green),#4faddc);color:#04121a;box-shadow:0 12px 35px #22bd7830}.secondary{background:#ffffff0c;color:white;border:1px solid #ffffff25}.hero-art{position:relative;min-height:390px;border:1px solid #ffffff1b;border-radius:30px;overflow:hidden;background:radial-gradient(circle at 60% 20%,#24516b 0,#122e40 38%,#0c1c29 75%);box-shadow:0 28px 80px #0006}.hero-art:before{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff20;border-radius:50%;right:-90px;top:-140px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05}.art-label{position:absolute;top:25px;left:27px;color:#d9e6ee;font-size:10px;letter-spacing:.2em;font-weight:800}.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;opacity:.9}.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07131d99,transparent 72%),linear-gradient(0deg,#07131d88,transparent 55%);pointer-events:none}.hero-art .art-label,.hero-art .art-caption,.hero-art .track{z-index:2}.hero-art .track{opacity:.55}.track{position:absolute;bottom:0;height:65px;width:100%;background:linear-gradient(180deg,#162b37,#09141c);border-top:2px solid #71818b}.track:after{content:"";position:absolute;left:0;right:0;top:27px;height:5px;background:repeating-linear-gradient(90deg,#71818b 0 30px,transparent 30px 55px)}
+.art-caption{position:absolute;right:25px;bottom:88px;text-align:right}.art-caption b{font-size:14px;display:block}.art-caption span{font-size:11px;color:#b5c6d1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 70px}.stat{padding:22px 24px;border-radius:18px;background:#ffffff08;border:1px solid #ffffff12}.stat strong{font-size:27px;display:block}.stat span{color:var(--muted);font-size:12px}
+.section{padding:66px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}.section h2,.page-title{font-size:clamp(30px,4vw,48px);letter-spacing:-.04em;margin:10px 0}.section-head p{color:var(--muted);max-width:430px;line-height:1.6;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#142b3b,#0d1d29);border:1px solid #ffffff13;border-radius:22px;padding:23px;min-height:210px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#ffffff35}.card .number{color:var(--green);font-size:11px;font-weight:900;letter-spacing:.18em}.card h3{font-size:21px;margin:13px 0 9px}.card p{color:var(--muted);font-size:14px;line-height:1.65}.card button{margin-top:12px;background:transparent;border:0;color:#8fd8ff;font-weight:850;padding:0}
+.banner{margin:35px 0 75px;padding:36px;border-radius:26px;background:linear-gradient(110deg,#123e39,#173b5d);display:flex;justify-content:space-between;align-items:center;gap:20px}.banner h2{margin:0 0 8px;font-size:30px}.banner p{margin:0;color:#c1d2dc}
+.page-hero{padding:60px 0 30px}.page-hero p{color:var(--muted);line-height:1.7;max-width:700px}.panel{background:#102433;border:1px solid #ffffff17;border-radius:24px;padding:28px;margin:20px 0 60px}.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.field label{display:block;font-size:12px;color:#b8c9d4;font-weight:800;margin:0 0 8px}.field input,.field select{width:100%;padding:15px 14px;border-radius:13px;background:#091923;border:1px solid #ffffff22;color:white;outline:none}.field input:focus,.field select:focus{border-color:var(--green)}.wide{grid-column:1/-1}.choice-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.train-choice{padding:14px 10px;border-radius:14px;border:1px solid #ffffff20;background:#091923;color:white;text-align:left}.train-choice strong{display:block;font-size:14px}.train-choice span{font-size:11px;color:var(--muted)}.train-choice.selected{border-color:var(--green);background:#163b36}.notice{color:#9fb3c0;font-size:12px;line-height:1.6}.result{display:none;margin-top:20px;padding:22px;border-radius:17px;background:#153b34;border:1px solid #2a9e70}.result.show{display:block}.result h3{margin:0 0 8px}.timeline{position:relative;margin:35px 0 65px;padding-left:30px}.timeline:before{content:"";position:absolute;left:7px;top:7px;bottom:5px;width:2px;background:linear-gradient(var(--green),var(--red),var(--blue))}.event{position:relative;padding:0 0 32px 20px}.event:before{content:"";position:absolute;left:-29px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px #22bd7820}.event:nth-child(2):before{background:var(--red);box-shadow:0 0 0 5px #e4484d20}.event:nth-child(3):before{background:var(--blue);box-shadow:0 0 0 5px #3288e820}.event time{font-size:12px;color:var(--gold);font-weight:900;letter-spacing:.12em}.event h3{margin:7px 0}.event p{margin:0;color:var(--muted);line-height:1.7;max-width:720px}
+.train-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.train-card{overflow:hidden;background:#102433;border:1px solid #ffffff16;border-radius:20px}.train-photo{display:block;width:100%;height:230px;object-fit:cover;background:#0b1c27}.train-card-copy{padding:19px 21px 21px}.train-card h3{margin:0 0 7px}.train-card p{font-size:13px;color:var(--muted);line-height:1.6;margin:0}.photo-credit{display:block;margin-top:12px;font-size:10px;color:#91a7b5}.photo-credit a{color:#9bd8f2;text-decoration:none}.photo-credit a:hover{text-decoration:underline}.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.info-item{padding:22px;border-radius:18px;background:#102433;border:1px solid #ffffff14}.info-item h3{margin:0 0 9px}.info-item p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+.final-feature{margin:55px 0 0;padding:45px 0 75px;background:linear-gradient(180deg,transparent,#0c2431)}.final-feature .feature-box{background:radial-gradient(circle at 75% 25%,#28566d,#102b3a 55%,#0b1b26);border:1px solid #ffffff1a;border-radius:28px;overflow:hidden;padding:30px;position:relative}.feature-photo{display:block;width:100%;max-height:430px;object-fit:cover;border-radius:18px;margin-top:22px}.feature-copy{position:relative;z-index:2;max-width:540px}.feature-copy h2{font-size:clamp(30px,4vw,48px);margin:12px 0}.feature-copy p{color:#c2d1da;line-height:1.7}
+footer{border-top:1px solid #ffffff15;padding:28px 0 38px;color:#8ea3b1;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:55px}.hero-art{min-height:330px}.cards{grid-template-columns:1fr 1fr}.choice-row{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.shell{padding:0 18px}.nav{height:72px}.menu{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:12px 18px 18px;background:#091923;border-bottom:1px solid #ffffff20;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks button{text-align:left}.hero{min-height:0;padding:45px 0}.hero-art{min-height:270px}.stats{grid-template-columns:1fr;gap:8px;margin-bottom:35px}.stat{padding:15px 18px}.cards,.train-list,.info-grid{grid-template-columns:1fr}.section{padding:42px 0}.section-head{display:block}.banner{display:block;padding:26px}.banner .btn{margin-top:20px}.form-grid{grid-template-columns:1fr}.wide{grid-column:auto}.train-card{grid-template-columns:100px 1fr}.page-hero{padding-top:42px}.panel{padding:19px}}
+</style>
+</head>
+<body>
+<header><div class="shell nav">
+  <div class="brand" onclick="showView('home')">
+    <svg class="logo" viewBox="0 0 100 100" aria-label="Dau Odakyu Tobu logo">
+      <path d="M50 4 L62 37 L96 50 L62 63 L50 96 L38 63 L4 50 L38 37 Z" fill="#3288e8"/>
+      <path d="M50 15 L50 85 M15 50 L85 50" stroke="#07131d" stroke-width="7" stroke-linecap="square"/>
+      <path d="M50 15 L50 85 M15 50 L85 50" stroke="#dceeff" stroke-width="2.2" stroke-linecap="square"/>
+    </svg>
+    <div class="brand-name"><span>DAU</span> <span>ODAKYU</span> <span>TOBU</span><small>RAILWAY • EVERY JOURNEY HAS A STORY</small></div>
+  </div>
+  <button class="menu" onclick="toggleMenu()">☰</button>
+  <nav class="navlinks" id="navlinks">
+    <button class="active" data-view="home" onclick="showView('home')">Home</button>
+    <button data-view="booking" onclick="showView('booking')">Booking</button>
+    <button data-view="evolution" onclick="showView('evolution')">Evolution</button>
+    <button data-view="trains" onclick="showView('trains')">Train Types</button>
+    <button data-view="info" onclick="showView('info')">Information</button>
+    <button class="book-nav" onclick="showView('booking')">Start Booking ↗</button>
+  </nav>
+</div></header>
+
+<main class="shell">
+<section class="view active" id="home">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Welcome aboard • Since 2014</div>
+      <h1>Make every journey <em>extraordinary.</em></h1>
+      <p class="lead">Discover a railway experience shaped by comfort, innovation and the joy of exploring. Choose your train, plan your journey and let the adventure begin.</p>
+      <div class="actions"><button class="btn primary" onclick="showView('booking')">Start Booking <span>→</span></button><button class="btn secondary" onclick="showView('trains')">Explore Our Trains</button></div>
+    </div>
+    <div class="hero-art">
+      <div class="art-label">DAU ODAKYU TOBU • SIGNATURE FLEET</div>
+      <img class="hero-photo" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Tobu_Series-N100-N101.jpg" alt="Real Tobu N100 Series Spacia X train photographed on the railway" loading="eager">
+      <div class="art-caption"><b>Designed for the journey</b><span>Comfort • Connection • Discovery</span></div>
+      <div class="track"></div>
+    </div>
+  </div>
+  <div class="stats"><div class="stat"><strong>2014</strong><span>The beginning of our railway story</span></div><div class="stat"><strong>4</strong><span>Signature train series to discover</span></div><div class="stat"><strong>∞</strong><span>New places. New memories.</span></div></div>
+  <section class="section">
+    <div class="section-head"><div><div class="eyebrow">Explore Dau Odakyu Tobu</div><h2>Your next chapter starts here.</h2></div><p>Everything you need to plan a trip, discover the fleet and learn about the railway.</p></div>
+    <div class="cards">
+      <article class="card"><div class="number">01 / JOURNEYS</div><h3>Train Booking</h3><p>Choose a train series, select your route and set your travel date in a few simple steps.</p><button onclick="showView('booking')">Plan a journey →</button></article>
+      <article class="card"><div class="number">02 / OUR STORY</div><h3>Evolution Story</h3><p>Explore the milestones that shaped the railway from its beginnings in 2014.</p><button onclick="showView('evolution')">Discover the story →</button></article>
+      <article class="card"><div class="number">03 / THE FLEET</div><h3>Types of Trains</h3><p>From local services to premium journeys, meet the trains in the Dau Odakyu Tobu family.</p><button onclick="showView('trains')">Meet the fleet →</button></article>
+    </div>
+  </section>
+  <div class="banner"><div><h2>Ready for your next adventure?</h2><p>Your seat is waiting. Let's make this journey memorable.</p></div><button class="btn primary" onclick="showView('booking')">Continue the cool adventures →</button></div>
+</section>
+
+<section class="view" id="booking">
+  <div class="page-hero"><div class="eyebrow">Your journey begins here</div><h1 class="page-title">Start Booking</h1><p>Choose your train and journey details. Your booking summary will appear when you confirm.</p></div>
+  <div class="panel">
+    <h2 style="margin-top:0">01. Choose a train</h2>
+    <div class="choice-row" id="trainChoices">
+      <button class="train-choice selected" data-train="Series 350" onclick="pickTrain(this)"><strong>350 Series</strong><span>Local • Sideways seats</span></button>
+      <button class="train-choice" data-train="Series 500" onclick="pickTrain(this)"><strong>500 Series</strong><span>Limited Express</span></button>
+      <button class="train-choice" data-train="Series 850" onclick="pickTrain(this)"><strong>850 Series</strong><span>Express service</span></button>
+      <button class="train-choice" data-train="Series 1000" onclick="pickTrain(this)"><strong>1000 Series</strong><span>Premium • Luxury</span></button>
+    </div>
+    <h2>02. Your journey details</h2>
+    <div class="form-grid">
+      <div class="field"><label for="from">Departure station</label><select id="from"><option>Daukyo</option><option>Daukyo Skytree</option><option>Kem Station</option><option>Dau Plaza</option><option>Dau City</option></select></div>
+      <div class="field"><label for="to">Arrival station</label><select id="to"><option>Daukyo Skytree</option><option>Dau Plaza</option><option>Dau City</option><option>Kem Station</option><option>Daukyo</option></select></div>
+      <div class="field"><label for="date">Travel date</label><input id="date" type="date"></div>
+      <div class="field"><label for="passengers">Passengers</label><select id="passengers"><option>1 passenger</option><option>2 passengers</option><option>3 passengers</option><option>4 passengers</option><option>5 passengers</option></select></div>
+      <div class="field"><label for="seat">Seat preference</label><select id="seat"><option>Window</option><option>Aisle</option><option>Any available seat</option></select></div>
+      <div class="field"><label for="car">Car number</label><select id="car"><option>Car 1</option><option>Car 2</option><option>Car 3</option><option>Car 4</option><option>Car 5</option></select></div>
+      <div class="wide"><button class="btn primary" onclick="makeBooking()">Book this journey →</button></div>
+    </div>
+    <p class="notice">Demo booking experience: this page creates an on-screen journey summary only. It does not issue a real ticket or take payment.</p>
+    <div class="result" id="bookingResult"><h3>You're all set for an adventure! ✦</h3><p id="bookingDetails"></p><button class="btn secondary" onclick="showView('home')">Back to Home</button></div>
+  </div>
+  <div class="banner"><div><h2>Want to explore the fleet first?</h2><p>Find the train that matches your journey.</p></div><button class="btn primary" onclick="showView('trains')">View Train Types →</button></div>
+</section>
+
+<section class="view" id="evolution">
+  <div class="page-hero"><div class="eyebrow">A journey through time</div><h1 class="page-title">The Evolution Story</h1><p>Every great journey begins somewhere. Follow the milestones of Dau Odakyu Tobu Railway, from its first chapter in 2014 to the railway experience it is today.</p></div>
+  <div class="timeline">
+    <div class="event"><time>2014 • THE BEGINNING</time><h3>A railway idea takes shape</h3><p>The first chapter begins. A vision for connecting destinations and making every trip an adventure starts to grow.</p></div>
+    <div class="event"><time>THE NEXT CHAPTER • GROWTH</time><h3>More trains, more possibilities</h3><p>The railway expands its train family and develops a wider range of services, from everyday local journeys to faster connections.</p></div>
+    <div class="event"><time>THE MODERN ERA • INNOVATION</time><h3>A new journey experience</h3><p>Comfort, design and a smoother booking experience become part of the railway's continuing evolution.</p></div>
+    <div class="event"><time>TODAY • THE ADVENTURE CONTINUES</time><h3>Looking ahead</h3><p>With a growing fleet and more destinations to discover, the next chapter is always just around the corner.</p></div>
+  </div>
+  <div class="banner"><div><h2>Be part of the next chapter.</h2><p>Choose your train and start a new journey.</p></div><button class="btn primary" onclick="showView('booking')">Start Booking Again →</button></div>
+</section>
+
+<section class="view" id="trains">
+  <div class="page-hero"><div class="eyebrow">Meet the fleet</div><h1 class="page-title">Types of Trains</h1><p>Discover the different train series in the Dau Odakyu Tobu Railway family. Select a series to learn what makes each journey special.</p></div>
+  <div class="train-list">
+    <article class="train-card">
+      <img class="train-photo" src="https://upload.wikimedia.org/wikipedia/commons/d/db/Tobu_Series20400-24423.jpg" alt="Tobu 20400 Series silver commuter train with yellow and navy bands" loading="lazy">
+      <div class="train-card-copy"><h3>Series 350</h3><p>Inspired by the Tobu 20400 Series. A local commuter train with a practical layout and sideways-facing seating.</p><small class="photo-credit">Reference photograph: MaedaAkihiko · <a href="https://commons.wikimedia.org/wiki/File:Tobu_Series20400-24423.jpg" target="_blank" rel="noopener">Wikimedia Commons · CC0</a></small></div>
+    </article>
+    <article class="train-card">
+      <img class="train-photo" src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Tobu-Series500_Revaty.jpg" alt="Tobu 500 Series Revaty silver limited express train" loading="lazy">
+      <div class="train-card-copy"><h3>Series 500</h3><p>Inspired by the Tobu 500 Series Revaty. A streamlined limited-express train for longer journeys.</p><small class="photo-credit">Reference photograph: MaedaAkihiko · <a href="https://commons.wikimedia.org/wiki/File:Tobu-Series500_Revaty.jpg" target="_blank" rel="noopener">Wikimedia Commons · CC BY-SA 4.0</a></small></div>
+    </article>
+    <article class="train-card">
+      <img class="train-photo" src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Tobu_Series60000-61618.jpg" alt="Tobu 60000 Series blue-front commuter train" loading="lazy">
+      <div class="train-card-copy"><h3>Series 850</h3><p>Inspired by the Tobu 60000 Series. A modern commuter train with the distinctive blue front and comfortable everyday service.</p><small class="photo-credit">Reference photograph: MaedaAkihiko · <a href="https://commons.wikimedia.org/wiki/File:Tobu_Series60000-61618.jpg" target="_blank" rel="noopener">Wikimedia Commons · CC0</a></small></div>
+    </article>
+    <article class="train-card">
+      <img class="train-photo" src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Tobu_Series-N100-N101.jpg" alt="Tobu N100 Series Spacia X white luxury limited express train" loading="lazy">
+      <div class="train-card-copy"><h3>Series 1000</h3><p>Inspired by the Tobu N100 Series Spacia X. The most luxurious train in the Dau Odakyu Tobu fleet, designed for a premium travel experience.</p><small class="photo-credit">Reference photograph: MaedaAkihiko · <a href="https://commons.wikimedia.org/wiki/File:Tobu_Series-N100-N101.jpg" target="_blank" rel="noopener">Wikimedia Commons · CC0</a></small></div>
+    </article>
+  </div>
+  <div class="final-feature">
+    <div class="feature-box">
+      <div class="feature-copy"><div class="eyebrow">A familiar favourite • Local service</div><h2>The 20400 Series-inspired journey.</h2><p>Inspired by the Tobu 20400 Series, this local-train feature celebrates the everyday railway atmosphere: practical, welcoming and ready for the next stop. The train's front destination branding carries the Dau Odakyu Tobu identity.</p></div>
+      <img class="feature-photo" src="https://upload.wikimedia.org/wikipedia/commons/d/db/Tobu_Series20400-24423.jpg" alt="Real Tobu 20400 Series train, the design reference for Dau Odakyu Tobu Series 350" loading="lazy">
+    </div>
+  </div>
+  <div class="banner"><div><h2>Found your favourite train?</h2><p>Continue the cool adventures and book your next ride.</p></div><button class="btn primary" onclick="showView('booking')">Start Booking Again →</button></div>
+</section>
+
+<section class="view" id="info">
+  <div class="page-hero"><div class="eyebrow">Good to know</div><h1 class="page-title">Railway Information</h1><p>Helpful details for planning your next Dau Odakyu Tobu Railway journey.</p></div>
+  <div class="info-grid">
+    <div class="info-item"><h3>Train Services</h3><p>Explore local, rapid, express and premium-style journeys across the train family.</p></div>
+    <div class="info-item"><h3>Stations & Routes</h3><p>Choose your departure and arrival stations in the booking page. More destinations can be added as the network grows.</p></div>
+    <div class="info-item"><h3>Seats & Cars</h3><p>Choose a car number and your preferred seat style when completing the booking form.</p></div>
+    <div class="info-item"><h3>Booking Guide</h3><p>Select a train, enter your travel details and confirm to see your booking summary.</p></div>
+    <div class="info-item"><h3>Our Identity</h3><p>The logo uses four Tobu-inspired directional lines, with Dau green, Odakyu red and Tobu blue wordmark colours.</p></div>
+    <div class="info-item"><h3>Need Help?</h3><p>For this website concept, use the booking form to preview a journey. The confirmation is a demonstration, not a real ticket.</p></div>
+  </div>
+  <div class="banner"><div><h2>Ready when you are.</h2><p>Choose a train and let the next adventure begin.</p></div><button class="btn primary" onclick="showView('booking')">Start Booking →</button></div>
+</section>
+</main>
+<footer><div class="shell foot"><div><b style="color:white">DAU ODAKYU TOBU RAILWAY</b><br>Every journey has a story.</div><div>© 2026 Dau Odakyu Tobu Railway • Travel with curiosity.</div></div></footer>
+<script>
+function showView(name){
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===name));
+  document.querySelectorAll('.navlinks button[data-view]').forEach(b=>b.classList.toggle('active',b.dataset.view===name));
+  document.getElementById('navlinks').classList.remove('open');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleMenu(){document.getElementById('navlinks').classList.toggle('open')}
+function pickTrain(btn){document.querySelectorAll('.train-choice').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected')}
+function makeBooking(){
+ const train=document.querySelector('.train-choice.selected').dataset.train;
+ const from=document.getElementById('from').value,to=document.getElementById('to').value;
+ const date=document.getElementById('date').value;
+ if(from===to){alert('Please choose two different stations.');return}
+ if(!date){alert('Please choose your travel date.');return}
+ const code='DAU-'+Math.random().toString(36).slice(2,7).toUpperCase();
+ document.getElementById('bookingDetails').textContent=`${code} • ${train} • ${from} → ${to} • ${date} • ${document.getElementById('passengers').value} • ${document.getElementById('seat').value} seat • ${document.getElementById('car').value}.`;
+ document.getElementById('bookingResult').classList.add('show');
+ document.getElementById('bookingResult').scrollIntoView({behavior:'smooth',block:'center'});
+}
+</script>
+</body>
+</html>
